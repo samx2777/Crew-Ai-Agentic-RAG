@@ -1,0 +1,6 @@
+product_id,product_name,category,price,in_stock
+1,Wireless Mouse - Ergonomic wireless mouse with 2.4GHz USB receiver ($19.99),Accessories,19.99,True
+2,Gaming Keyboard - Mechanical keyboard with RGB backlight ($59.99),Gaming,59.99,True
+3,Noise Cancelling Headphones - Bluetooth over-ear headphones with noise cancellation ($129.99),Audio,129.99,True
+4,4K Monitor - 27-inch 4K UHD display with HDMI and DisplayPort ($299.99),Monitors,299.99,False
+5,Laptop Stand - Adjustable aluminum laptop stand for desks ($39.99),Accessories,39.99,True

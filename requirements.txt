@@ -1,0 +1,25 @@
+# Core dependencies
+chromadb>=1.0.20
+pandas>=2.3.1
+crewai>=0.177.0
+sentence-transformers>=3.0.1  # latest stable with crewai
+
+# Google Gemini integration via LiteLLM
+litellm>=1.0.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+
+# Environment management
+python-dotenv>=1.0.1
+
+# Additional utilities
+numpy>=1.26.0
+pydantic>=2.7.0  # crewai 0.177.0 requires pydantic v2
+
+# Optional: Other LLM providers
+# openai>=1.13.3
+# anthropic
+
+# Development dependencies (optional)
+# jupyter
+# ipykernel

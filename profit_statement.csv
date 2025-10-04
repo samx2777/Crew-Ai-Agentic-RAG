@@ -1,0 +1,25 @@
+year,month,profit,expenses,amount,hot_selling_product
+2024,January,15000,8000,23000,Wireless Mouse
+2024,February,18000,9000,27000,Gaming Keyboard
+2024,March,22000,10000,32000,Headphones
+2024,April,19000,8500,27500,4K Monitor
+2024,May,25000,11000,36000,Smartwatch
+2024,June,28000,12000,40000,Smart TV
+2024,July,32000,13000,45000,Bluetooth Speaker
+2024,August,35000,14000,49000,Drone
+2024,September,30000,12500,42500,VR Headset
+2024,October,38000,15000,53000,Smart Refrigerator
+2024,November,42000,16000,58000,Portable SSD
+2024,December,45000,17000,62000,Smartphone Stand
+2023,January,12000,7000,19000,USB-C Hub
+2023,February,14000,7500,21500,External Hard Drive
+2023,March,16000,8000,24000,Noise Cancelling Headphones
+2023,April,18000,8500,26500,Bluetooth Speaker
+2023,May,20000,9000,29000,Air Fryer
+2023,June,22000,9500,31500,Smart TV
+2023,July,24000,10000,34000,Webcam
+2023,August,26000,10500,36500,Action Camera
+2023,September,28000,11000,39000,Office Chair
+2023,October,30000,11500,41500,Desk Lamp
+2023,November,32000,12000,44000,Mechanical Pencil
+2023,December,35000,12500,47500,Noise Reduction Earplugs

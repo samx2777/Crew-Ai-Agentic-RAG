@@ -1,0 +1,38 @@
+order_id,customer_name,product,order_date,status,total
+5001,Alice Smith,Wireless Mouse,2024-08-15,Delivered,19.99
+5002,Bob Johnson,Gaming Keyboard,2024-08-16,Shipped,59.99
+5003,Carol Davis,Headphones,2024-08-17,Processing,129.99
+5004,David Wilson,4K Monitor,2024-08-18,Delivered,299.99
+5005,Eva Brown,Laptop Stand,2024-08-19,Shipped,39.99
+5006,Frank Miller,Gaming Keyboard,2024-08-20,Delivered,59.99
+5007,Chris Johnson,Smartwatch,2024-08-22,Processing,199.99
+5008,Sarah Wilson,Smart TV,2024-08-23,Processing,449.99
+5009,Mike Davis,USB-C Hub,2024-08-24,Shipped,49.99
+5010,Lisa White,Smartphone Stand,2024-08-25,Cancelled,29.99
+5011,John Brown,External Hard Drive,2024-08-26,Processing,149.99
+5012,Jane Smith,Noise Cancelling Headphones,2024-08-27,Delivered,199.99
+5013,Michael Lee,Bluetooth Speaker,2024-08-28,Delivered,49.99
+5014,Chris Johnson,Smartwatch,2024-08-29,Processing,199.99
+5015,Sophia Taylor,Coffee Maker,2024-08-30,Shipped,99.99
+5016,David Kim,Drone,2024-08-31,Delivered,299.99
+5017,Emma Wilson,Gaming Console,2024-09-01,Cancelled,499.99
+5018,Oliver Brown,Air Fryer,2024-09-02,Processing,99.99
+5019,Lucas Martin,Smart TV,2024-09-03,Shipped,449.99
+5020,Mia Davis,Blender,2024-09-04,Delivered,99.99
+5021,Isabella Garcia,Tablet,2024-09-05,Processing,299.99
+5022,Ethan Rodriguez,E-Reader,2024-09-06,Delivered,149.99
+5023,Charlotte Martinez,Office Chair,2024-09-07,Shipped,199.99
+5024,Amelia Hernandez,VR Headset,2024-09-08,Cancelled,299.99
+5025,Mason Lopez,Microwave Oven,2024-09-09,Delivered,99.99
+5026,Harper Gonzalez,Webcam,2024-09-10,Processing,99.99
+5027,Ella Perez,Action Camera,2024-09-11,Delivered,299.99
+5028,James Hall,External Hard Drive,2024-09-12,Delivered,149.99
+5029,Benjamin Allen,Wireless Earbuds,2024-09-13,Processing,49.99
+5030,Avery Young,Mechanical Pencil,2024-09-14,Shipped,9.99
+5031,Scarlett King,Smart Refrigerator,2024-09-15,Delivered,999.99
+5032,Liam Scott,Noise Reduction Earplugs,2024-09-16,Delivered,19.99
+5033,Aria Green,USB-C Hub,2024-09-17,Cancelled,49.99
+5034,Henry Adams,Portable SSD,2024-09-18,Delivered,149.99
+5035,Chloe Baker,Desk Lamp,2024-09-19,Shipped,29.99
+5036,Jackson Nelson,Laptop Stand,2024-09-20,Processing,39.99
+5037,Layla Carter,Smartphone Stand,2024-09-21,Delivered,29.99

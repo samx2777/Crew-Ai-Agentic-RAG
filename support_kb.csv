@@ -1,0 +1,6 @@
+id,question,category
+1,Q: How do I redeem a gift voucher? A: Enter your gift voucher code at checkout to redeem the balance.,Payment
+2,"Q: What payment methods are accepted? A: We accept credit cards, debit cards, PayPal, and gift vouchers.",Payment
+3,"Q: Do you offer student discounts? A: Yes, students can register with a valid ID for a 10% discount.",Discounts
+4,Q: How long is the warranty period? A: Most products come with a 1-year manufacturer warranty.,Warranty
+5,"Q: Can I return a product? A: Yes, you can return products within 30 days of purchase in original condition.",Returns
